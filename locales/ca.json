@@ -1,0 +1,62 @@
+{
+  "name": "Català",
+  "brand": "Little Ruler",
+  "language": "Idioma",
+  "help": "Ajuda",
+  "privacy": "Privacitat",
+  "hero": "Mira com creix el teu fill",
+  "intro": "Demana-li que es posi dret i enquadra’l de cap a peus. L’aplicació estima l’alçada al dispositiu. Desa la mesura quan s’estabilitzi.",
+  "cta": "Com es mesura",
+  "features": [
+    [
+      "Detecció automàtica",
+      "Mou la càmera a poc a poc sobre el terra i enquadra la coroneta i tots dos peus."
+    ],
+    [
+      "El creixement amb el temps",
+      "Al diari pots consultar les alçades per data i la corba de creixement."
+    ],
+    [
+      "Les imatges queden al dispositiu",
+      "El dispositiu detecta la postura i el terra en temps real."
+    ]
+  ],
+  "journal": "Diari de creixement",
+  "screenshot": "Diari amb l’última alçada, la corba de creixement i les mesures anteriors",
+  "stepsTitle": "Mesurar l’alçada",
+  "steps": [
+    "Tria un lloc amb llum uniforme. Demana a l’infant que es tregui les sabates i la gorra i es posi dret.",
+    "Inicia la mesura i permet l’accés a la càmera.",
+    "Mou la càmera a poc a poc sobre el terra i enquadra la coroneta i tots dos peus.",
+    "Demana-li que no es mogui fins que aparegui el resultat. Desa’l o torna a mesurar."
+  ],
+  "troubleshooting": [
+    "No apareix cap resultat?",
+    "Deixa una sola persona a l’enquadrament, comprova que els peus siguin visibles i evita els terres brillants. Pots canviar el permís de la càmera als ajustos del sistema."
+  ],
+  "records": [
+    "Gestionar les mesures",
+    "Al diari pots consultar les alçades per data i la corba de creixement. Per suprimir una entrada, toca’n el botó d’eliminació i confirma-ho. Els resultats són estimacions per a ús domèstic."
+  ],
+  "contact": [
+    "Assistència",
+    "Comunica un problema",
+    "No incloguis fotografies d’infants ni dades personals al missatge."
+  ],
+  "policies": [
+    [
+      "Càmera i registres",
+      "El dispositiu detecta la postura i el terra en temps real. L’aplicació no desa fotos ni vídeos ni envia imatges al desenvolupador. Quan deses una mesura, la data, l’alçada estimada i l’origen s’escriuen en una base de dades local."
+    ],
+    [
+      "Les teves opcions",
+      "La família decideix quines mesures desa. Pots esborrar registres del diari i revocar l’accés a la càmera als ajustos del sistema. La inclusió de les dades locals a les còpies de seguretat depèn dels ajustos del dispositiu."
+    ],
+    [
+      "Compte i serveis",
+      "L’aplicació no requereix cap compte i no incorpora anuncis, seguiment de tercers ni SDK d’analítica. El web s’allotja a GitHub Pages. La declaració de privacitat de GitHub s’aplica a les visites."
+    ]
+  ],
+  "githubPrivacy": "Declaració de privacitat de GitHub",
+  "dir": "ltr"
+}

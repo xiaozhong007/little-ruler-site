@@ -1,0 +1,62 @@
+{
+  "name": "Français",
+  "brand": "Petite Toise",
+  "language": "Langue",
+  "help": "Aide",
+  "privacy": "Confidentialité",
+  "hero": "Suivez votre enfant au fil des centimètres",
+  "intro": "Cadrez votre enfant debout, de la tête aux pieds. Petite Toise estime sa taille sur votre appareil. Enregistrez la mesure une fois qu’elle se stabilise.",
+  "cta": "Comment mesurer",
+  "features": [
+    [
+      "Repérage automatique",
+      "Balayez doucement le sol avec la caméra, puis cadrez votre enfant en entier."
+    ],
+    [
+      "Une courbe au fil du temps",
+      "Retrouvez les mesures par date dans le carnet."
+    ],
+    [
+      "Les images restent sur l’appareil",
+      "Seuls la taille confirmée, la source et l’heure de la mesure sont conservées."
+    ]
+  ],
+  "journal": "Carnet de croissance",
+  "screenshot": "Carnet affichant la dernière taille, la courbe de croissance et les mesures passées",
+  "stepsTitle": "Prendre une mesure",
+  "steps": [
+    "Choisissez un endroit bien éclairé. Demandez à votre enfant de se tenir droit, sans chaussures ni chapeau.",
+    "Lancez la mesure et autorisez l’accès à la caméra.",
+    "Balayez doucement le sol et cadrez le sommet du crâne et les deux pieds.",
+    "Gardez la pose jusqu’au résultat, puis enregistrez ou recommencez."
+  ],
+  "troubleshooting": [
+    "Aucun résultat ?",
+    "Cadrez une seule personne, dégagez les pieds et évitez les sols réfléchissants. L’accès à la caméra se règle dans les paramètres système."
+  ],
+  "records": [
+    "Gérer les mesures",
+    "Consultez les tailles dans le carnet. Pour effacer une mesure, touchez son bouton de suppression et confirmez. Ces estimations sont destinées à un usage familial."
+  ],
+  "contact": [
+    "Assistance",
+    "Signaler un problème",
+    "N’incluez ni photo d’enfant ni données personnelles dans votre message."
+  ],
+  "policies": [
+    [
+      "Caméra et mesures",
+      "L’appareil analyse les images en direct pour repérer la posture et le sol. L’app ne conserve ni photo ni vidéo et n’envoie aucune image au développeur. La date, la taille estimée et la source de chaque mesure enregistrée sont stockées dans une base locale."
+    ],
+    [
+      "Vos choix",
+      "Les parents choisissent les mesures à conserver. Vous pouvez effacer une entrée du carnet et retirer l’accès à la caméra dans les paramètres système. La sauvegarde des données locales dépend des réglages de l’appareil."
+    ],
+    [
+      "Compte et services",
+      "L’app ne nécessite aucun compte et n’intègre ni publicité, ni suivi tiers, ni SDK d’analyse. Ce site est hébergé sur GitHub Pages. La déclaration de confidentialité de GitHub s’applique aux visites."
+    ]
+  ],
+  "githubPrivacy": "Déclaration de confidentialité de GitHub",
+  "dir": "ltr"
+}

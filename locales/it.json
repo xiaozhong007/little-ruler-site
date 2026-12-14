@@ -1,0 +1,62 @@
+{
+  "name": "Italiano",
+  "brand": "Little Ruler",
+  "language": "Lingua",
+  "help": "Aiuto",
+  "privacy": "Privacy",
+  "hero": "Guarda quanto è cresciuto il tuo bambino",
+  "intro": "Inquadralo in piedi dalla testa ai piedi. L’app stima l’altezza sul dispositivo. Quando il valore si stabilizza, puoi salvarlo nel diario.",
+  "cta": "Come misurare",
+  "features": [
+    [
+      "Rilevamento automatico",
+      "Muovi lentamente la fotocamera sul pavimento e inquadra la sommità della testa ed entrambi i piedi."
+    ],
+    [
+      "La crescita nel tempo",
+      "Nel diario trovi le altezze per data e la curva di crescita."
+    ],
+    [
+      "Elaborazione sul dispositivo",
+      "Il dispositivo riconosce la postura e il pavimento in tempo reale."
+    ]
+  ],
+  "journal": "Diario della crescita",
+  "screenshot": "Diario con ultima altezza, curva di crescita e misure precedenti",
+  "stepsTitle": "Misurare l’altezza",
+  "steps": [
+    "Scegli un punto con luce uniforme. Chiedi al bambino di togliere scarpe e cappello e di stare dritto.",
+    "Avvia la misurazione e consenti l’accesso alla fotocamera.",
+    "Muovi lentamente la fotocamera sul pavimento e inquadra la sommità della testa ed entrambi i piedi.",
+    "Chiedigli di restare fermo fino al risultato, poi salva o riprova."
+  ],
+  "troubleshooting": [
+    "Nessun risultato?",
+    "Inquadra una sola persona, libera la visuale dei piedi ed evita i pavimenti riflettenti. Puoi cambiare i permessi della fotocamera nelle impostazioni di sistema."
+  ],
+  "records": [
+    "Gestire le misure",
+    "Nel diario trovi le altezze per data e la curva di crescita. Per cancellare una misura, tocca il relativo pulsante di eliminazione e conferma. I risultati sono stime per uso domestico."
+  ],
+  "contact": [
+    "Assistenza",
+    "Segnala un problema",
+    "Non includere foto di bambini o dati personali nella segnalazione."
+  ],
+  "policies": [
+    [
+      "Fotocamera e misure",
+      "Il dispositivo riconosce la postura e il pavimento in tempo reale. L’app non salva foto o video né invia immagini allo sviluppatore. Salvando una misura, data, altezza stimata e fonte vengono registrate in una banca dati locale."
+    ],
+    [
+      "Le tue scelte",
+      "I genitori decidono quali misure salvare. Puoi cancellare le voci dal diario e revocare l’accesso alla fotocamera nelle impostazioni di sistema. L’inclusione dei dati locali nei backup dipende dalle impostazioni del dispositivo."
+    ],
+    [
+      "Account e servizi",
+      "L’app non richiede un account e non contiene pubblicità, tracciamento di terze parti o SDK di analisi. Il sito è ospitato su GitHub Pages. Alle visite si applica l’informativa sulla privacy di GitHub."
+    ]
+  ],
+  "githubPrivacy": "Informativa sulla privacy di GitHub",
+  "dir": "ltr"
+}

@@ -1,0 +1,62 @@
+{
+  "name": "Dansk",
+  "brand": "Little Ruler",
+  "language": "Sprog",
+  "help": "Hjælp",
+  "privacy": "Privatlivspolitik",
+  "hero": "Se, hvor meget dit barn er vokset",
+  "intro": "Lad barnet stå oprejst, og få hele kroppen med i billedet. Appen anslår højden på din enhed. Gem målingen, når tallet er stabilt.",
+  "cta": "Sådan måler du",
+  "features": [
+    [
+      "Automatisk registrering",
+      "Før kameraet langsomt hen over gulvet, og få issen og begge fødder med."
+    ],
+    [
+      "Følg væksten over tid",
+      "I dagbogen kan du se højden efter dato og følge vækstkurven."
+    ],
+    [
+      "Billederne bliver på enheden",
+      "Enheden genkender kropsholdningen og gulvet i realtid."
+    ]
+  ],
+  "journal": "Vækstdagbog",
+  "screenshot": "Dagbog med seneste højde, vækstkurve og tidligere målinger",
+  "stepsTitle": "Mål barnets højde",
+  "steps": [
+    "Vælg et sted med jævnt lys. Bed barnet tage sko og hue af og stå oprejst.",
+    "Start målingen, og giv adgang til kameraet.",
+    "Før kameraet langsomt hen over gulvet, og få issen og begge fødder med.",
+    "Bed barnet stå stille, indtil resultatet vises. Gem det, eller mål igen."
+  ],
+  "troubleshooting": [
+    "Intet resultat?",
+    "Sørg for, at kun én person er i billedet, og at fødderne er synlige. Undgå blanke gulve. Kameraadgangen kan ændres i systemindstillingerne."
+  ],
+  "records": [
+    "Administrer målinger",
+    "I dagbogen kan du se højden efter dato og følge vækstkurven. Tryk på sletteknappen ved en måling, og bekræft for at fjerne den. Resultaterne er skøn til hjemmebrug."
+  ],
+  "contact": [
+    "Support",
+    "Indberet et problem",
+    "Undlad at sende billeder af børn eller personoplysninger."
+  ],
+  "policies": [
+    [
+      "Kamera og målinger",
+      "Enheden genkender kropsholdningen og gulvet i realtid. Appen gemmer hverken billeder eller video og sender ingen billeder til udvikleren. Når du gemmer, lagres dato, anslået højde og målekilde i en lokal database."
+    ],
+    [
+      "Dine valg",
+      "Forældre vælger, hvilke målinger der skal gemmes. Du kan slette poster i dagbogen og trække kameraadgangen tilbage i systemindstillingerne. Enhedens indstillinger afgør, om lokale data indgår i sikkerhedskopier."
+    ],
+    [
+      "Konto og tjenester",
+      "Appen kræver ingen konto og indeholder ingen reklamer, tredjepartssporing eller analyse-SDK’er. Webstedet ligger på GitHub Pages. GitHubs privatlivserklæring gælder ved besøg."
+    ]
+  ],
+  "githubPrivacy": "GitHubs privatlivserklæring",
+  "dir": "ltr"
+}

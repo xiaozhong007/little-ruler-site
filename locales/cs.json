@@ -1,0 +1,62 @@
+{
+  "name": "Čeština",
+  "brand": "Little Ruler",
+  "language": "Jazyk",
+  "help": "Nápověda",
+  "privacy": "Ochrana soukromí",
+  "hero": "Sledujte, jak vaše dítě roste",
+  "intro": "Zaberte stojící dítě od hlavy až k patě. Aplikace odhadne výšku přímo v zařízení. Jakmile se hodnota ustálí, můžete ji uložit.",
+  "cta": "Jak měřit",
+  "features": [
+    [
+      "Automatické rozpoznání",
+      "Pomalu namiřte fotoaparát na podlahu a zaberte temeno hlavy i obě chodidla."
+    ],
+    [
+      "Růst v čase",
+      "V deníku najdete výšku podle data i graf růstu."
+    ],
+    [
+      "Zpracování v zařízení",
+      "Zařízení vyhodnocuje polohu těla a podlahu v reálném čase."
+    ]
+  ],
+  "journal": "Deník růstu",
+  "screenshot": "Deník s poslední výškou, grafem růstu a předchozími záznamy",
+  "stepsTitle": "Měření výšky",
+  "steps": [
+    "Vyberte rovnoměrně osvětlené místo. Dítě by mělo stát rovně, bez bot a pokrývky hlavy.",
+    "Spusťte měření a povolte přístup k fotoaparátu.",
+    "Pomalu namiřte fotoaparát na podlahu a zaberte temeno hlavy i obě chodidla.",
+    "Počkejte bez pohybu na výsledek. Uložte jej nebo měření opakujte."
+  ],
+  "troubleshooting": [
+    "Výsledek se nezobrazuje?",
+    "V záběru má být jediná osoba. Uvolněte prostor kolem nohou a vyhněte se lesklým podlahám. Přístup k fotoaparátu můžete změnit v nastavení systému."
+  ],
+  "records": [
+    "Správa záznamů",
+    "V deníku najdete výšku podle data i graf růstu. Záznam odstraníte tlačítkem pro smazání a následným potvrzením. Výsledky jsou odhady pro domácí použití."
+  ],
+  "contact": [
+    "Podpora",
+    "Nahlásit problém",
+    "Nepřikládejte fotografie dětí ani osobní údaje."
+  ],
+  "policies": [
+    [
+      "Fotoaparát a záznamy",
+      "Zařízení vyhodnocuje polohu těla a podlahu v reálném čase. Aplikace neukládá fotografie ani videa a neposílá snímky vývojáři. Při uložení zapíše datum, odhad výšky a zdroj měření do místní databáze."
+    ],
+    [
+      "Vaše údaje",
+      "O uložení každého měření rozhodují rodiče. Záznamy lze smazat v deníku a přístup k fotoaparátu odvolat v nastavení systému. Zahrnutí místních dat do záloh závisí na nastavení zařízení."
+    ],
+    [
+      "Účet a služby",
+      "Aplikace nevyžaduje účet, neobsahuje reklamy, sledování třetími stranami ani analytické SDK. Web hostuje GitHub Pages a na jeho návštěvy se vztahují zásady ochrany soukromí GitHubu."
+    ]
+  ],
+  "githubPrivacy": "Prohlášení GitHubu o ochraně soukromí",
+  "dir": "ltr"
+}

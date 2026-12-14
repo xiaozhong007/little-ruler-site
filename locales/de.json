@@ -1,0 +1,62 @@
+{
+  "name": "Deutsch",
+  "brand": "Little Ruler",
+  "language": "Sprache",
+  "help": "Hilfe",
+  "privacy": "Datenschutz",
+  "hero": "So wächst Ihr Kind",
+  "intro": "Ihr Kind steht aufrecht, Kopf und Füße sind im Bild. Little Ruler schätzt die Körpergröße direkt auf Ihrem Gerät. Sobald der Wert stabil ist, können Sie ihn speichern.",
+  "cta": "Zur Messanleitung",
+  "features": [
+    [
+      "Automatische Erkennung",
+      "Schwenken Sie die Kamera langsam über den Boden und nehmen Sie Ihr Kind von Kopf bis Fuß ins Bild."
+    ],
+    [
+      "Wachstum im Verlauf",
+      "Im Tagebuch sehen Sie frühere Messungen nach Datum und als Kurve."
+    ],
+    [
+      "Bilder bleiben auf dem Gerät",
+      "Gespeichert werden nur die bestätigte Größe, die Messquelle und der Zeitpunkt."
+    ]
+  ],
+  "journal": "Wachstumstagebuch",
+  "screenshot": "Wachstumstagebuch mit aktueller Größe, Wachstumskurve und früheren Messungen",
+  "stepsTitle": "Größe messen",
+  "steps": [
+    "Wählen Sie einen gleichmäßig beleuchteten Ort. Ihr Kind sollte ohne Schuhe und Mütze aufrecht stehen.",
+    "Starten Sie die Messung und erlauben Sie den Kamerazugriff.",
+    "Schwenken Sie das Gerät über den Boden. Scheitel und beide Füße müssen sichtbar sein.",
+    "Ihr Kind bleibt ruhig stehen, bis der Wert erscheint. Speichern Sie ihn oder messen Sie erneut."
+  ],
+  "troubleshooting": [
+    "Kein Messwert?",
+    "Im Bild sollte nur eine Person stehen. Halten Sie die Füße frei und meiden Sie spiegelnde Böden. Den Kamerazugriff ändern Sie in den Systemeinstellungen."
+  ],
+  "records": [
+    "Messungen verwalten",
+    "Frühere Werte finden Sie im Tagebuch. Tippen Sie zum Entfernen auf die Löschtaste am Eintrag und bestätigen Sie. Die Werte sind Schätzungen für den Hausgebrauch."
+  ],
+  "contact": [
+    "Support kontaktieren",
+    "Problem melden",
+    "Bitte senden Sie keine Kinderfotos oder persönlichen Daten mit."
+  ],
+  "policies": [
+    [
+      "Kamera und Messwerte",
+      "Das Gerät erkennt Körperhaltung und Boden in Echtzeit. Die App speichert weder Fotos noch Videos und sendet keine Bilder an den Entwickler. Gespeicherte Einträge enthalten Datum, geschätzte Größe und Messquelle in einer lokalen Datenbank."
+    ],
+    [
+      "Ihre Daten verwalten",
+      "Eltern entscheiden, welche Messungen sie speichern. Einträge lassen sich im Tagebuch löschen, der Kamerazugriff in den Systemeinstellungen entziehen. Ob lokale Daten in Systemsicherungen enthalten sind, hängt von den Geräteeinstellungen ab."
+    ],
+    [
+      "Konto und Dienste",
+      "Die App erfordert kein Konto und enthält keine Werbung, kein Tracking durch Dritte und keine Analyse-SDKs. Diese Website nutzt GitHub Pages. Für Besuche gilt die Datenschutzerklärung von GitHub."
+    ]
+  ],
+  "githubPrivacy": "Datenschutzerklärung von GitHub",
+  "dir": "ltr"
+}

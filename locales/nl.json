@@ -1,0 +1,62 @@
+{
+  "name": "Nederlands",
+  "brand": "Little Ruler",
+  "language": "Taal",
+  "help": "Hulp",
+  "privacy": "Privacybeleid",
+  "hero": "Zie hoeveel je kind is gegroeid",
+  "intro": "Laat je kind rechtop staan en breng het van top tot teen in beeld. De app schat de lengte op je apparaat. Sla de meting op zodra de waarde stabiel is.",
+  "cta": "Zo meet je",
+  "features": [
+    [
+      "Automatische herkenning",
+      "Beweeg de camera langzaam over de vloer en breng de kruin en beide voeten in beeld."
+    ],
+    [
+      "Groei door de jaren heen",
+      "In het dagboek vind je de lengtes op datum en de groeicurve."
+    ],
+    [
+      "Verwerking op je apparaat",
+      "Je apparaat herkent de houding en de vloer in realtime."
+    ]
+  ],
+  "journal": "Groeidagboek",
+  "screenshot": "Groeidagboek met de laatste lengte, de groeicurve en eerdere metingen",
+  "stepsTitle": "De lengte meten",
+  "steps": [
+    "Kies een gelijkmatig verlichte plek. Laat je kind zonder schoenen of hoofddeksel rechtop staan.",
+    "Start de meting en geef toegang tot de camera.",
+    "Beweeg de camera langzaam over de vloer en breng de kruin en beide voeten in beeld.",
+    "Laat je kind stilstaan tot de uitkomst verschijnt. Sla die op of meet opnieuw."
+  ],
+  "troubleshooting": [
+    "Nog geen resultaat?",
+    "Zorg dat er één persoon in beeld is, houd de voeten zichtbaar en vermijd spiegelende vloeren. Je kunt de cameratoegang wijzigen in de systeeminstellingen."
+  ],
+  "records": [
+    "Metingen beheren",
+    "In het dagboek vind je de lengtes op datum en de groeicurve. Tik bij een meting op de verwijderknop en bevestig om deze te wissen. De resultaten zijn schattingen voor thuis."
+  ],
+  "contact": [
+    "Contact met ondersteuning",
+    "Een probleem melden",
+    "Stuur geen foto's van kinderen of persoonlijke gegevens mee."
+  ],
+  "policies": [
+    [
+      "Camera en metingen",
+      "Je apparaat herkent de houding en de vloer in realtime. De app bewaart geen foto's of video's en stuurt geen beelden naar de ontwikkelaar. Bij het opslaan komen de datum, de geschatte lengte en de bron van de meting in een lokale database."
+    ],
+    [
+      "Jouw keuzes",
+      "Ouders bepalen welke metingen ze bewaren. Je kunt metingen uit het dagboek wissen en cameratoegang intrekken in de systeeminstellingen. Of lokale gegevens in systeemback-ups komen, hangt af van de apparaatinstellingen."
+    ],
+    [
+      "Account en diensten",
+      "De app vereist geen account en bevat geen advertenties, tracking door derden of analyse-SDK's. Deze website draait op GitHub Pages. Bij bezoek geldt de privacyverklaring van GitHub."
+    ]
+  ],
+  "githubPrivacy": "Privacyverklaring van GitHub",
+  "dir": "ltr"
+}

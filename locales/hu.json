@@ -1,0 +1,62 @@
+{
+  "name": "Magyar",
+  "brand": "Little Ruler",
+  "language": "Nyelv",
+  "help": "Súgó",
+  "privacy": "Adatvédelem",
+  "hero": "Nézze meg, mennyit nőtt a gyermeke",
+  "intro": "A gyermek álljon egyenesen, és tetőtől talpig látszódjon a képen. Az alkalmazás a készüléken becsüli meg a magasságot. Mentse az értéket, amikor már nem változik.",
+  "cta": "Mérési útmutató",
+  "features": [
+    [
+      "Automatikus felismerés",
+      "Lassan pásztázza végig a padlót a kamerával, majd a fejtető és mindkét lábfej kerüljön a képbe."
+    ],
+    [
+      "Növekedés az idő múlásával",
+      "A naplóban dátum szerint láthatók a mérések és a növekedési görbe."
+    ],
+    [
+      "Feldolgozás a készüléken",
+      "A készülék valós időben ismeri fel a testtartást és a padlót."
+    ]
+  ],
+  "journal": "Növekedési napló",
+  "screenshot": "Napló a legutóbbi magassággal, a növekedési görbével és a korábbi mérésekkel",
+  "stepsTitle": "Magasságmérés",
+  "steps": [
+    "Válasszon egyenletesen megvilágított helyet. A gyermek vegye le a cipőjét és a sapkáját, majd álljon egyenesen.",
+    "Indítsa el a mérést, és engedélyezze a kamera használatát.",
+    "Lassan pásztázza végig a padlót a kamerával, majd a fejtető és mindkét lábfej kerüljön a képbe.",
+    "A gyermek maradjon mozdulatlan az eredmény megjelenéséig. Mentse az értéket, vagy mérjen újra."
+  ],
+  "troubleshooting": [
+    "Nincs eredmény?",
+    "Csak egy ember legyen a képen, semmi ne takarja a lábfejét, és kerülje a fényes padlót. A kamera engedélye a rendszerbeállításokban módosítható."
+  ],
+  "records": [
+    "Mérések kezelése",
+    "A naplóban dátum szerint láthatók a mérések és a növekedési görbe. Egy bejegyzés eltávolításához érintse meg a törlés gombot, majd erősítse meg. Az értékek otthoni használatra szánt becslések."
+  ],
+  "contact": [
+    "Ügyfélszolgálat",
+    "Hiba bejelentése",
+    "Ne mellékeljen gyermekfotókat vagy személyes adatokat."
+  ],
+  "policies": [
+    [
+      "Kamera és mérések",
+      "A készülék valós időben ismeri fel a testtartást és a padlót. Az alkalmazás nem ment fényképet vagy videót, és nem küld képeket a fejlesztőnek. Mentéskor a dátum, a becsült magasság és a mérés forrása helyi adatbázisba kerül."
+    ],
+    [
+      "Az Ön adatai",
+      "A szülő dönt az egyes mérések mentéséről. A bejegyzések törölhetők a naplóból, a kameraengedély pedig visszavonható a rendszerbeállításokban. A helyi adatok biztonsági mentése a készülék beállításaitól függ."
+    ],
+    [
+      "Fiók és szolgáltatások",
+      "Nincs szükség fiókra. Az alkalmazásban nincs hirdetés, harmadik fél általi követés vagy elemzési SDK. A webhelyet a GitHub Pages üzemelteti. A látogatásokra a GitHub adatvédelmi nyilatkozata vonatkozik."
+    ]
+  ],
+  "githubPrivacy": "A GitHub adatvédelmi nyilatkozata",
+  "dir": "ltr"
+}

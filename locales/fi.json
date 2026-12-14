@@ -1,0 +1,62 @@
+{
+  "name": "Suomi",
+  "brand": "Little Ruler",
+  "language": "Kieli",
+  "help": "Ohje",
+  "privacy": "Tietosuojaseloste",
+  "hero": "Katso, miten lapsesi kasvaa",
+  "intro": "Pyydä lasta seisomaan suorassa ja rajaa hänet kuvaan päästä varpaisiin. Sovellus arvioi pituuden laitteellasi. Tallenna lukema, kun se vakiintuu.",
+  "cta": "Mittausohje",
+  "features": [
+    [
+      "Automaattinen tunnistus",
+      "Liikuta kameraa hitaasti lattian yllä ja ota päälaki ja molemmat jalat kuvaan."
+    ],
+    [
+      "Seuraa kasvua",
+      "Päiväkirjasta näet pituudet päivämäärän mukaan sekä kasvukäyrän."
+    ],
+    [
+      "Kuvat pysyvät laitteessa",
+      "Laite tunnistaa asennon ja lattian reaaliajassa."
+    ]
+  ],
+  "journal": "Kasvupäiväkirja",
+  "screenshot": "Päiväkirjan uusin pituus, kasvukäyrä ja aiemmat mittaukset",
+  "stepsTitle": "Pituuden mittaaminen",
+  "steps": [
+    "Valitse tasaisesti valaistu paikka. Pyydä lasta riisumaan kengät ja päähine ja seisomaan suorassa.",
+    "Aloita mittaus ja salli kameran käyttö.",
+    "Liikuta kameraa hitaasti lattian yllä ja ota päälaki ja molemmat jalat kuvaan.",
+    "Pyydä lasta pysymään paikallaan tulokseen asti. Tallenna tulos tai mittaa uudelleen."
+  ],
+  "troubleshooting": [
+    "Eikö tulosta näy?",
+    "Pidä kuvassa vain yksi henkilö, varmista että jalat näkyvät ja vältä kiiltäviä lattioita. Kameran käyttöoikeutta voi muuttaa järjestelmäasetuksissa."
+  ],
+  "records": [
+    "Mittausten hallinta",
+    "Päiväkirjasta näet pituudet päivämäärän mukaan sekä kasvukäyrän. Poista merkintä napauttamalla sen poistopainiketta ja vahvistamalla poisto. Tulokset ovat kotikäyttöön tarkoitettuja arvioita."
+  ],
+  "contact": [
+    "Tuki",
+    "Ilmoita ongelmasta",
+    "Älä liitä ilmoitukseen lasten kuvia tai henkilötietoja."
+  ],
+  "policies": [
+    [
+      "Kamera ja pituustiedot",
+      "Laite tunnistaa asennon ja lattian reaaliajassa. Sovellus ei tallenna kuvia tai videoita eikä lähetä kuvia kehittäjälle. Tallennettaessa päivämäärä, arvioitu pituus ja mittauksen lähde kirjataan paikalliseen tietokantaan."
+    ],
+    [
+      "Omat valintasi",
+      "Vanhemmat päättävät kunkin mittauksen tallentamisesta. Merkinnät voi poistaa päiväkirjasta ja kameran käyttöoikeuden perua järjestelmäasetuksissa. Paikallisten tietojen sisältyminen varmuuskopioihin riippuu laitteen asetuksista."
+    ],
+    [
+      "Tili ja palvelut",
+      "Sovellus ei edellytä tiliä eikä sisällä mainoksia, kolmansien osapuolten seurantaa tai analytiikan SDK-paketteja. Sivusto on GitHub Pages -palvelussa, ja vierailuihin sovelletaan GitHubin tietosuojaselostetta."
+    ]
+  ],
+  "githubPrivacy": "GitHubin tietosuojaseloste",
+  "dir": "ltr"
+}

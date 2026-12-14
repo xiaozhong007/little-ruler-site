@@ -1,0 +1,62 @@
+{
+  "name": "Türkçe",
+  "brand": "Little Ruler",
+  "language": "Dil",
+  "help": "Yardım",
+  "privacy": "Gizlilik",
+  "hero": "Çocuğunuzun ne kadar büyüdüğünü görün",
+  "intro": "Çocuğunuz dik dururken başından ayaklarına kadar kadraja alın. Uygulama boyunu cihazınızda tahmin eder. Değer sabitlenince günlüğe kaydedebilirsiniz.",
+  "cta": "Nasıl ölçülür?",
+  "features": [
+    [
+      "Otomatik algılama",
+      "Kamerayı zeminin üzerinde yavaşça gezdirip başın tepesini ve her iki ayağı kadraja alın."
+    ],
+    [
+      "Zaman içinde büyüme",
+      "Günlükte tarihe göre boy ölçümlerini ve büyüme grafiğini görebilirsiniz."
+    ],
+    [
+      "Görüntüler cihazda kalır",
+      "Cihaz, duruşu ve zemini gerçek zamanlı olarak algılar."
+    ]
+  ],
+  "journal": "Büyüme günlüğü",
+  "screenshot": "Son boy ölçümünü, büyüme grafiğini ve önceki ölçümleri gösteren günlük",
+  "stepsTitle": "Boy ölçümü",
+  "steps": [
+    "Işığın dengeli olduğu bir yer seçin. Çocuğunuzdan ayakkabısını ve şapkasını çıkarıp dik durmasını isteyin.",
+    "Ölçümü başlatın ve kamera erişimine izin verin.",
+    "Kamerayı zeminin üzerinde yavaşça gezdirip başın tepesini ve her iki ayağı kadraja alın.",
+    "Sonuç görünene kadar çocuğunuz hareket etmeden dursun. Sonucu kaydedin veya tekrar ölçün."
+  ],
+  "troubleshooting": [
+    "Sonuç görünmüyor mu?",
+    "Kadraja yalnızca bir kişi girsin. Ayakların önünü açın ve parlak zeminlerden kaçının. Kamera iznini sistem ayarlarından değiştirebilirsiniz."
+  ],
+  "records": [
+    "Ölçümleri yönetme",
+    "Günlükte tarihe göre boy ölçümlerini ve büyüme grafiğini görebilirsiniz. Bir kaydı kaldırmak için yanındaki silme düğmesine dokunup onaylayın. Sonuçlar evde kullanım için tahmini değerlerdir."
+  ],
+  "contact": [
+    "Destek",
+    "Sorun bildir",
+    "Bildiriminize çocuk fotoğrafları veya kişisel bilgiler eklemeyin."
+  ],
+  "policies": [
+    [
+      "Kamera ve boy kayıtları",
+      "Cihaz, duruşu ve zemini gerçek zamanlı olarak algılar. Uygulama fotoğraf veya video kaydetmez ve geliştiriciye görüntü göndermez. Bir ölçüm kaydedildiğinde tarih, tahmini boy ve ölçüm kaynağı yerel veritabanına yazılır."
+    ],
+    [
+      "Verileriniz",
+      "Hangi ölçümlerin kaydedileceğine ebeveynler karar verir. Günlükten kayıtları silebilir, sistem ayarlarından kamera iznini geri alabilirsiniz. Yerel verilerin yedeklenmesi cihaz ayarlarına bağlıdır."
+    ],
+    [
+      "Hesap ve hizmetler",
+      "Uygulama hesap gerektirmez, reklam, üçüncü taraf takibi veya analiz SDK’sı içermez. Site GitHub Pages üzerinde barındırılır. Ziyaretlerde GitHub’ın gizlilik bildirimi geçerlidir."
+    ]
+  ],
+  "githubPrivacy": "GitHub Gizlilik Bildirimi",
+  "dir": "ltr"
+}

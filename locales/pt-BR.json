@@ -1,0 +1,62 @@
+{
+  "name": "Português (Brasil)",
+  "brand": "Little Ruler",
+  "language": "Idioma",
+  "help": "Ajuda",
+  "privacy": "Privacidade",
+  "hero": "Veja quanto seu filho cresceu",
+  "intro": "Enquadre a criança de pé, da cabeça aos pés. O app estima a altura no aparelho. Quando o valor estabilizar, salve a medição no diário.",
+  "cta": "Como medir",
+  "features": [
+    [
+      "Detecção automática",
+      "Mova a câmera devagar sobre o chão e enquadre o topo da cabeça e os dois pés."
+    ],
+    [
+      "Crescimento ao longo do tempo",
+      "Veja no diário as alturas por data e a curva de crescimento."
+    ],
+    [
+      "Processamento no aparelho",
+      "O aparelho reconhece a postura e o chão em tempo real."
+    ]
+  ],
+  "journal": "Diário de crescimento",
+  "screenshot": "Diário com a altura mais recente, o gráfico de crescimento e as medições anteriores",
+  "stepsTitle": "Medir a altura",
+  "steps": [
+    "Escolha um local com iluminação uniforme. Peça à criança que tire os sapatos e o boné e fique em pé, com as costas retas.",
+    "Inicie a medição e permita o acesso à câmera.",
+    "Mova a câmera devagar sobre o chão e enquadre o topo da cabeça e os dois pés.",
+    "Peça à criança que fique parada até aparecer o resultado. Salve ou meça novamente."
+  ],
+  "troubleshooting": [
+    "O resultado não aparece?",
+    "Deixe apenas uma pessoa no enquadramento, tire os objetos da frente dos pés e evite pisos que refletem luz. Altere a permissão da câmera nos ajustes do sistema."
+  ],
+  "records": [
+    "Gerenciar medições",
+    "Veja no diário as alturas por data e a curva de crescimento. Para remover um registro, toque no botão de excluir e confirme. Os resultados são estimativas para uso em casa."
+  ],
+  "contact": [
+    "Suporte",
+    "Relatar um problema",
+    "Não inclua fotos de crianças ou dados pessoais no relato."
+  ],
+  "policies": [
+    [
+      "Câmera e registros",
+      "O aparelho reconhece a postura e o chão em tempo real. O app não salva fotos nem vídeos e não envia imagens ao desenvolvedor. Ao salvar, a data, a altura estimada e a origem da medição são gravadas em um banco de dados local."
+    ],
+    [
+      "Suas escolhas",
+      "Os responsáveis decidem quais medições salvar. Você pode excluir registros no diário e revogar o acesso à câmera nos ajustes do sistema. A inclusão dos dados locais no backup depende dos ajustes do aparelho."
+    ],
+    [
+      "Conta e serviços",
+      "O app dispensa cadastro e não usa anúncios, rastreamento de terceiros ou SDKs de análise. O site fica hospedado no GitHub Pages. A declaração de privacidade do GitHub se aplica às visitas."
+    ]
+  ],
+  "githubPrivacy": "Declaração de privacidade do GitHub",
+  "dir": "ltr"
+}

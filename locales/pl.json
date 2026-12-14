@@ -1,0 +1,62 @@
+{
+  "name": "Polski",
+  "brand": "Little Ruler",
+  "language": "Język",
+  "help": "Pomoc",
+  "privacy": "Prywatność",
+  "hero": "Zobacz, jak rośnie Twoje dziecko",
+  "intro": "Poproś dziecko, by stanęło prosto, i obejmij kadrem całą sylwetkę. Aplikacja szacuje wzrost na urządzeniu. Zapisz wynik, gdy się ustabilizuje.",
+  "cta": "Jak mierzyć",
+  "features": [
+    [
+      "Automatyczne rozpoznawanie",
+      "Powoli skieruj aparat na podłogę i obejmij kadrem czubek głowy oraz obie stopy."
+    ],
+    [
+      "Wzrost w czasie",
+      "W dzienniku znajdziesz wyniki według dat i wykres wzrostu."
+    ],
+    [
+      "Obraz zostaje na urządzeniu",
+      "Urządzenie rozpoznaje postawę i podłogę w czasie rzeczywistym."
+    ]
+  ],
+  "journal": "Dziennik wzrostu",
+  "screenshot": "Dziennik z ostatnim wynikiem, wykresem wzrostu i wcześniejszymi pomiarami",
+  "stepsTitle": "Pomiar wzrostu",
+  "steps": [
+    "Wybierz równomiernie oświetlone miejsce. Poproś dziecko, by zdjęło buty i nakrycie głowy i stanęło prosto.",
+    "Rozpocznij pomiar i zezwól na dostęp do aparatu.",
+    "Powoli skieruj aparat na podłogę i obejmij kadrem czubek głowy oraz obie stopy.",
+    "Dziecko powinno stać nieruchomo do pojawienia się wyniku. Zapisz go lub powtórz pomiar."
+  ],
+  "troubleshooting": [
+    "Brak wyniku?",
+    "W kadrze powinna być jedna osoba. Odsłoń stopy i unikaj błyszczącej podłogi. Uprawnienia aparatu zmienisz w ustawieniach systemu."
+  ],
+  "records": [
+    "Zarządzanie pomiarami",
+    "W dzienniku znajdziesz wyniki według dat i wykres wzrostu. Aby usunąć wpis, dotknij przy nim przycisku usuwania i potwierdź. Wyniki są szacunkami do użytku domowego."
+  ],
+  "contact": [
+    "Pomoc techniczna",
+    "Zgłoś problem",
+    "Nie dołączaj zdjęć dzieci ani danych osobowych."
+  ],
+  "policies": [
+    [
+      "Aparat i pomiary",
+      "Urządzenie rozpoznaje postawę i podłogę w czasie rzeczywistym. Aplikacja nie zapisuje zdjęć ani filmów i nie wysyła obrazu do dewelopera. Po zapisaniu pomiaru data, szacowany wzrost i źródło pomiaru trafiają do lokalnej bazy danych."
+    ],
+    [
+      "Twoje dane",
+      "Rodzice decydują, które pomiary zachować. Wpisy można usunąć w dzienniku, a dostęp do aparatu cofnąć w ustawieniach systemu. Ustawienia urządzenia decydują o uwzględnieniu danych lokalnych w kopiach zapasowych."
+    ],
+    [
+      "Konto i usługi",
+      "Aplikacja nie wymaga konta i nie zawiera reklam, śledzenia przez podmioty trzecie ani pakietów SDK do analityki. Strona korzysta z GitHub Pages. Do odwiedzin stosuje się oświadczenie GitHub o ochronie prywatności."
+    ]
+  ],
+  "githubPrivacy": "Oświadczenie GitHub o ochronie prywatności",
+  "dir": "ltr"
+}

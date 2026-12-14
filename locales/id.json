@@ -1,0 +1,62 @@
+{
+  "name": "Bahasa Indonesia",
+  "brand": "Little Ruler",
+  "language": "Bahasa",
+  "help": "Bantuan",
+  "privacy": "Kebijakan privasi",
+  "hero": "Lihat pertambahan tinggi anak Anda",
+  "intro": "Minta anak berdiri tegak dan pastikan seluruh tubuhnya terlihat. Aplikasi memperkirakan tinggi badan di perangkat Anda. Simpan hasilnya setelah angkanya stabil.",
+  "cta": "Cara mengukur",
+  "features": [
+    [
+      "Deteksi otomatis",
+      "Arahkan kamera perlahan melintasi lantai hingga puncak kepala dan kedua kaki terlihat."
+    ],
+    [
+      "Pantau pertumbuhan",
+      "Di jurnal, Anda dapat melihat tinggi badan menurut tanggal dan grafik pertumbuhan."
+    ],
+    [
+      "Gambar tetap di perangkat",
+      "Perangkat mengenali postur dan lantai secara langsung."
+    ]
+  ],
+  "journal": "Jurnal pertumbuhan",
+  "screenshot": "Jurnal berisi tinggi terbaru, grafik pertumbuhan, dan pengukuran sebelumnya",
+  "stepsTitle": "Mengukur tinggi badan",
+  "steps": [
+    "Pilih tempat dengan pencahayaan merata. Minta anak melepas sepatu dan topi lalu berdiri tegak.",
+    "Mulai pengukuran dan izinkan akses kamera.",
+    "Arahkan kamera perlahan melintasi lantai hingga puncak kepala dan kedua kaki terlihat.",
+    "Minta anak tetap diam sampai hasil muncul. Simpan atau ukur kembali."
+  ],
+  "troubleshooting": [
+    "Hasil belum muncul?",
+    "Pastikan hanya ada satu orang dalam gambar, kedua kaki terlihat jelas, dan lantai tidak memantulkan cahaya. Izin kamera dapat diubah di pengaturan sistem."
+  ],
+  "records": [
+    "Mengelola catatan",
+    "Di jurnal, Anda dapat melihat tinggi badan menurut tanggal dan grafik pertumbuhan. Untuk menghapus catatan, ketuk tombol hapus lalu konfirmasikan. Hasil merupakan perkiraan untuk penggunaan di rumah."
+  ],
+  "contact": [
+    "Dukungan",
+    "Laporkan masalah",
+    "Jangan sertakan foto anak atau data pribadi dalam laporan."
+  ],
+  "policies": [
+    [
+      "Kamera dan catatan tinggi",
+      "Perangkat mengenali postur dan lantai secara langsung. Aplikasi tidak menyimpan foto atau video dan tidak mengirimkan gambar kepada pengembang. Saat Anda menyimpan hasil, tanggal, perkiraan tinggi, dan sumber pengukuran dicatat dalam basis data lokal."
+    ],
+    [
+      "Pilihan Anda",
+      "Orang tua memilih pengukuran yang akan disimpan. Anda dapat menghapus catatan dari jurnal dan mencabut izin kamera melalui pengaturan sistem. Pengaturan perangkat menentukan apakah data lokal disertakan dalam cadangan sistem."
+    ],
+    [
+      "Akun dan layanan",
+      "Aplikasi ini tidak memerlukan akun dan tidak memuat iklan, pelacakan pihak ketiga, atau SDK analitik. Situs ini dihosting di GitHub Pages. Pernyataan privasi GitHub berlaku untuk kunjungan ke situs."
+    ]
+  ],
+  "githubPrivacy": "Pernyataan privasi GitHub",
+  "dir": "ltr"
+}

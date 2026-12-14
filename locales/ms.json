@@ -1,0 +1,62 @@
+{
+  "name": "Bahasa Melayu",
+  "brand": "Little Ruler",
+  "language": "Bahasa",
+  "help": "Bantuan",
+  "privacy": "Dasar privasi",
+  "hero": "Lihat berapa banyak anak anda meninggi",
+  "intro": "Minta anak berdiri tegak dan pastikan seluruh badannya kelihatan. Aplikasi menganggarkan ketinggian pada peranti anda. Simpan bacaan apabila nilainya stabil.",
+  "cta": "Cara mengukur",
+  "features": [
+    [
+      "Pengesanan automatik",
+      "Gerakkan kamera perlahan-lahan merentasi lantai dan pastikan bahagian atas kepala serta kedua-dua kaki kelihatan."
+    ],
+    [
+      "Ikuti tumbesaran",
+      "Dalam jurnal, anda boleh melihat ketinggian mengikut tarikh serta carta tumbesaran."
+    ],
+    [
+      "Imej kekal pada peranti",
+      "Peranti mengesan postur dan lantai dalam masa nyata."
+    ]
+  ],
+  "journal": "Jurnal tumbesaran",
+  "screenshot": "Jurnal yang memaparkan ketinggian terkini, carta tumbesaran dan ukuran terdahulu",
+  "stepsTitle": "Mengukur ketinggian",
+  "steps": [
+    "Pilih tempat dengan pencahayaan sekata. Minta anak menanggalkan kasut dan topi serta berdiri tegak.",
+    "Mulakan pengukuran dan benarkan akses kamera.",
+    "Gerakkan kamera perlahan-lahan merentasi lantai dan pastikan bahagian atas kepala serta kedua-dua kaki kelihatan.",
+    "Minta anak berdiri diam sehingga keputusan muncul. Simpan atau ukur semula."
+  ],
+  "troubleshooting": [
+    "Tiada bacaan?",
+    "Pastikan hanya seorang berada dalam bingkai dan kaki tidak terlindung. Elakkan lantai berkilat. Kebenaran kamera boleh diubah dalam tetapan sistem."
+  ],
+  "records": [
+    "Mengurus rekod",
+    "Dalam jurnal, anda boleh melihat ketinggian mengikut tarikh serta carta tumbesaran. Untuk membuang rekod, ketik butang padam dan sahkan. Bacaan ialah anggaran untuk kegunaan di rumah."
+  ],
+  "contact": [
+    "Sokongan",
+    "Laporkan masalah",
+    "Jangan sertakan gambar kanak-kanak atau maklumat peribadi dalam laporan."
+  ],
+  "policies": [
+    [
+      "Kamera dan rekod ketinggian",
+      "Peranti mengesan postur dan lantai dalam masa nyata. Aplikasi tidak menyimpan foto atau video dan tidak menghantar imej kepada pembangun. Apabila bacaan disimpan, tarikh, anggaran ketinggian dan sumber ukuran direkodkan dalam pangkalan data setempat."
+    ],
+    [
+      "Pilihan anda",
+      "Ibu bapa memilih bacaan yang ingin disimpan. Anda boleh memadamkan rekod dalam jurnal dan membatalkan kebenaran kamera melalui tetapan sistem. Tetapan peranti menentukan sama ada data setempat disertakan dalam sandaran sistem."
+    ],
+    [
+      "Akaun dan perkhidmatan",
+      "Aplikasi ini tidak memerlukan akaun dan tidak mengandungi iklan, penjejakan pihak ketiga atau SDK analitik. Laman ini dihoskan di GitHub Pages. Pernyataan privasi GitHub terpakai apabila anda melawat laman ini."
+    ]
+  ],
+  "githubPrivacy": "Pernyataan privasi GitHub",
+  "dir": "ltr"
+}

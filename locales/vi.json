@@ -1,0 +1,62 @@
+{
+  "name": "Tiếng Việt",
+  "brand": "Little Ruler",
+  "language": "Ngôn ngữ",
+  "help": "Trợ giúp",
+  "privacy": "Chính sách quyền riêng tư",
+  "hero": "Xem con đã cao thêm bao nhiêu",
+  "intro": "Hãy để trẻ đứng thẳng và lấy trọn hình từ đầu đến chân. Ứng dụng ước tính chiều cao ngay trên thiết bị. Khi số đo ổn định, bạn có thể lưu vào nhật ký.",
+  "cta": "Cách đo",
+  "features": [
+    [
+      "Tự động nhận diện",
+      "Di chuyển camera chậm qua sàn, lấy trọn đỉnh đầu và cả hai bàn chân."
+    ],
+    [
+      "Theo dõi theo thời gian",
+      "Trong nhật ký, bạn có thể xem chiều cao theo ngày và biểu đồ tăng trưởng."
+    ],
+    [
+      "Hình ảnh nằm trên thiết bị",
+      "Thiết bị nhận diện tư thế và mặt sàn theo thời gian thực."
+    ]
+  ],
+  "journal": "Nhật ký tăng trưởng",
+  "screenshot": "Nhật ký hiển thị chiều cao mới nhất, biểu đồ tăng trưởng và các lần đo trước",
+  "stepsTitle": "Đo chiều cao",
+  "steps": [
+    "Chọn nơi có ánh sáng đều. Cho trẻ bỏ giày và mũ rồi đứng thẳng.",
+    "Bắt đầu đo và cho phép truy cập camera.",
+    "Di chuyển camera chậm qua sàn, lấy trọn đỉnh đầu và cả hai bàn chân.",
+    "Cho trẻ đứng yên đến khi có kết quả. Lưu lại hoặc đo lại."
+  ],
+  "troubleshooting": [
+    "Chưa có kết quả?",
+    "Chỉ để một người trong khung hình, bảo đảm hai chân không bị che và tránh sàn phản chiếu. Bạn có thể đổi quyền camera trong cài đặt hệ thống."
+  ],
+  "records": [
+    "Quản lý số đo",
+    "Trong nhật ký, bạn có thể xem chiều cao theo ngày và biểu đồ tăng trưởng. Để xóa một mục, chạm vào nút xóa cạnh mục đó rồi xác nhận. Số đo là giá trị ước tính dùng trong gia đình."
+  ],
+  "contact": [
+    "Hỗ trợ",
+    "Báo sự cố",
+    "Vui lòng không đính kèm ảnh trẻ em hoặc thông tin cá nhân."
+  ],
+  "policies": [
+    [
+      "Camera và số đo",
+      "Thiết bị nhận diện tư thế và mặt sàn theo thời gian thực. Ứng dụng không lưu ảnh hay video và không gửi hình ảnh cho nhà phát triển. Khi lưu kết quả, ngày đo, chiều cao ước tính và nguồn đo được ghi vào cơ sở dữ liệu trên thiết bị."
+    ],
+    [
+      "Quyền lựa chọn của bạn",
+      "Cha mẹ quyết định có lưu từng kết quả hay không. Bạn có thể xóa mục trong nhật ký hoặc thu hồi quyền camera trong cài đặt hệ thống. Việc dữ liệu trên thiết bị có nằm trong bản sao lưu hay không tùy thuộc vào cài đặt thiết bị."
+    ],
+    [
+      "Tài khoản và dịch vụ",
+      "Ứng dụng không yêu cầu tài khoản, không có quảng cáo, công cụ theo dõi của bên thứ ba hay SDK phân tích. Trang web được lưu trữ trên GitHub Pages. Tuyên bố về quyền riêng tư của GitHub áp dụng khi bạn truy cập trang web."
+    ]
+  ],
+  "githubPrivacy": "Tuyên bố về quyền riêng tư của GitHub",
+  "dir": "ltr"
+}

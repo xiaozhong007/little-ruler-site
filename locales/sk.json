@@ -1,0 +1,62 @@
+{
+  "name": "Slovenčina",
+  "brand": "Little Ruler",
+  "language": "Jazyk",
+  "help": "Pomocník",
+  "privacy": "Ochrana súkromia",
+  "hero": "Sledujte, ako vaše dieťa rastie",
+  "intro": "Zachyťte stojace dieťa od hlavy po päty. Aplikácia odhadne výšku priamo v zariadení. Keď sa hodnota ustáli, môžete ju uložiť.",
+  "cta": "Ako merať",
+  "features": [
+    [
+      "Automatické rozpoznanie",
+      "Pomaly nasmerujte kameru na podlahu a zachyťte temeno hlavy aj obe chodidlá."
+    ],
+    [
+      "Rast v čase",
+      "V denníku nájdete výšku podľa dátumu aj graf rastu."
+    ],
+    [
+      "Spracovanie v zariadení",
+      "Zariadenie vyhodnocuje postoj a podlahu v reálnom čase."
+    ]
+  ],
+  "journal": "Denník rastu",
+  "screenshot": "Denník s poslednou výškou, grafom rastu a staršími meraniami",
+  "stepsTitle": "Meranie výšky",
+  "steps": [
+    "Vyberte rovnomerne osvetlené miesto. Dieťa by malo stáť vzpriamene bez topánok a pokrývky hlavy.",
+    "Spustite meranie a povoľte prístup ku kamere.",
+    "Pomaly nasmerujte kameru na podlahu a zachyťte temeno hlavy aj obe chodidlá.",
+    "Počkajte bez pohybu na výsledok. Uložte ho alebo meranie zopakujte."
+  ],
+  "troubleshooting": [
+    "Výsledok sa nezobrazuje?",
+    "V zábere nechajte iba jednu osobu. Uvoľnite priestor okolo nôh a vyhnite sa lesklým podlahám. Prístup ku kamere môžete zmeniť v nastaveniach systému."
+  ],
+  "records": [
+    "Správa záznamov",
+    "V denníku nájdete výšku podľa dátumu aj graf rastu. Záznam odstránite tlačidlom na vymazanie a následným potvrdením. Výsledky sú odhady na domáce použitie."
+  ],
+  "contact": [
+    "Podpora",
+    "Nahlásiť problém",
+    "Neprikladajte fotografie detí ani osobné údaje."
+  ],
+  "policies": [
+    [
+      "Kamera a záznamy",
+      "Zariadenie vyhodnocuje postoj a podlahu v reálnom čase. Aplikácia neukladá fotografie ani videá a neposiela zábery vývojárovi. Pri uložení zapíše dátum, odhad výšky a zdroj merania do miestnej databázy."
+    ],
+    [
+      "Vaše údaje",
+      "O uložení každého merania rozhodujú rodičia. Záznamy možno vymazať v denníku a prístup ku kamere odvolať v nastaveniach systému. Zahrnutie miestnych údajov do záloh závisí od nastavení zariadenia."
+    ],
+    [
+      "Účet a služby",
+      "Aplikácia nevyžaduje účet a neobsahuje reklamy, sledovanie tretími stranami ani analytické SDK. Web hostí GitHub Pages a na návštevy sa vzťahuje vyhlásenie GitHubu o ochrane súkromia."
+    ]
+  ],
+  "githubPrivacy": "Vyhlásenie GitHubu o ochrane súkromia",
+  "dir": "ltr"
+}

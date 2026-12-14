@@ -1,0 +1,62 @@
+{
+  "name": "Português (Portugal)",
+  "brand": "Little Ruler",
+  "language": "Idioma",
+  "help": "Ajuda",
+  "privacy": "Privacidade",
+  "hero": "Veja quanto cresceu a sua criança",
+  "intro": "Enquadre a criança de pé, da cabeça aos pés. A aplicação estima a altura no dispositivo. Quando o valor estabilizar, pode guardá-lo no diário.",
+  "cta": "Como medir",
+  "features": [
+    [
+      "Deteção automática",
+      "Mova a câmara lentamente sobre o chão e enquadre o topo da cabeça e ambos os pés."
+    ],
+    [
+      "O crescimento ao longo do tempo",
+      "Consulte as alturas por data e a curva de crescimento no diário."
+    ],
+    [
+      "Processamento no dispositivo",
+      "O dispositivo reconhece a postura e o chão em tempo real."
+    ]
+  ],
+  "journal": "Diário de crescimento",
+  "screenshot": "Diário com a última altura, o gráfico de crescimento e as medições anteriores",
+  "stepsTitle": "Medir a altura",
+  "steps": [
+    "Escolha um local com luz uniforme. Peça à criança que tire os sapatos e o chapéu e se mantenha direita.",
+    "Inicie a medição e permita o acesso à câmara.",
+    "Mova a câmara lentamente sobre o chão e enquadre o topo da cabeça e ambos os pés.",
+    "Peça à criança que fique quieta até aparecer o resultado. Guarde-o ou repita a medição."
+  ],
+  "troubleshooting": [
+    "O resultado não aparece?",
+    "Enquadre apenas uma pessoa, desimpeça a zona dos pés e evite pavimentos refletores. Pode alterar a permissão da câmara nas definições do sistema."
+  ],
+  "records": [
+    "Gerir medições",
+    "Consulte as alturas por data e a curva de crescimento no diário. Para apagar um registo, toque no botão de eliminação e confirme. Os resultados são estimativas para uso doméstico."
+  ],
+  "contact": [
+    "Apoio",
+    "Comunicar um problema",
+    "Não inclua fotografias de crianças nem dados pessoais na mensagem."
+  ],
+  "policies": [
+    [
+      "Câmara e registos",
+      "O dispositivo reconhece a postura e o chão em tempo real. A aplicação não guarda fotografias nem vídeos, nem envia imagens ao programador. Ao guardar uma medição, a data, a altura estimada e a origem ficam numa base de dados local."
+    ],
+    [
+      "As suas escolhas",
+      "Os pais decidem que medições guardar. Pode apagar registos no diário e revogar o acesso à câmara nas definições do sistema. A inclusão dos dados locais nas cópias de segurança depende das definições do dispositivo."
+    ],
+    [
+      "Conta e serviços",
+      "A aplicação dispensa registo e não inclui publicidade, rastreio por terceiros nem SDK de análise. Este site está alojado no GitHub Pages. A declaração de privacidade do GitHub aplica-se às visitas."
+    ]
+  ],
+  "githubPrivacy": "Declaração de privacidade do GitHub",
+  "dir": "ltr"
+}

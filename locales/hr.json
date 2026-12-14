@@ -1,0 +1,62 @@
+{
+  "name": "Hrvatski",
+  "brand": "Little Ruler",
+  "language": "Jezik",
+  "help": "Pomoć",
+  "privacy": "Privatnost",
+  "hero": "Pratite kako vaše dijete raste",
+  "intro": "Neka dijete stoji uspravno, a u kadru bude od glave do pete. Aplikacija procjenjuje visinu na uređaju. Spremite rezultat kad se vrijednost ustali.",
+  "cta": "Kako mjeriti",
+  "features": [
+    [
+      "Automatsko prepoznavanje",
+      "Polako prijeđite kamerom preko poda i obuhvatite tjeme i oba stopala."
+    ],
+    [
+      "Rast tijekom vremena",
+      "U dnevniku možete pregledati visine po datumu i krivulju rasta."
+    ],
+    [
+      "Obrada na uređaju",
+      "Uređaj prepoznaje držanje tijela i pod u stvarnom vremenu."
+    ]
+  ],
+  "journal": "Dnevnik rasta",
+  "screenshot": "Dnevnik s posljednjom visinom, krivuljom rasta i ranijim mjerenjima",
+  "stepsTitle": "Mjerenje visine",
+  "steps": [
+    "Odaberite ravnomjerno osvijetljeno mjesto. Neka dijete skine cipele i kapu te stane uspravno.",
+    "Pokrenite mjerenje i dopustite pristup kameri.",
+    "Polako prijeđite kamerom preko poda i obuhvatite tjeme i oba stopala.",
+    "Neka dijete miruje dok se ne pojavi rezultat. Spremite ga ili ponovite mjerenje."
+  ],
+  "troubleshooting": [
+    "Nema rezultata?",
+    "U kadru neka bude samo jedna osoba. Uklonite predmete ispred stopala i izbjegavajte sjajne podove. Pristup kameri možete promijeniti u postavkama sustava."
+  ],
+  "records": [
+    "Upravljanje mjerenjima",
+    "U dnevniku možete pregledati visine po datumu i krivulju rasta. Za uklanjanje zapisa dodirnite njegov gumb za brisanje i potvrdite. Rezultati su procjene za kućnu uporabu."
+  ],
+  "contact": [
+    "Podrška",
+    "Prijavite problem",
+    "Nemojte priložiti fotografije djece ni osobne podatke."
+  ],
+  "policies": [
+    [
+      "Kamera i zapisi",
+      "Uređaj prepoznaje držanje tijela i pod u stvarnom vremenu. Aplikacija ne sprema fotografije ni videozapise i ne šalje slike razvojnom programeru. Pri spremanju se datum, procijenjena visina i izvor mjerenja zapisuju u lokalnu bazu podataka."
+    ],
+    [
+      "Vaši podaci",
+      "Roditelji odlučuju koje će mjerenje spremiti. Zapise možete obrisati u dnevniku, a pristup kameri opozvati u postavkama sustava. O postavkama uređaja ovisi hoće li lokalni podaci biti uključeni u sigurnosnu kopiju."
+    ],
+    [
+      "Račun i usluge",
+      "Aplikacija ne zahtijeva račun i ne sadrži oglase, praćenje trećih strana ni analitičke SDK-ove. Web-mjesto se nalazi na usluzi GitHub Pages. Na posjete se primjenjuje GitHubova izjava o privatnosti."
+    ]
+  ],
+  "githubPrivacy": "GitHubova izjava o privatnosti",
+  "dir": "ltr"
+}

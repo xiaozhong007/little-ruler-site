@@ -1,0 +1,62 @@
+{
+  "name": "Svenska",
+  "brand": "Little Ruler",
+  "language": "Språk",
+  "help": "Hjälp",
+  "privacy": "Integritetspolicy",
+  "hero": "Se hur ditt barn växer",
+  "intro": "Låt barnet stå rakt och få med hela kroppen i bilden. Appen uppskattar längden på din enhet. Spara mätningen när värdet har stabiliserats.",
+  "cta": "Så mäter du",
+  "features": [
+    [
+      "Automatisk avläsning",
+      "För kameran långsamt över golvet och få med hjässan och båda fötterna."
+    ],
+    [
+      "Följ längden över tid",
+      "I dagboken ser du längden efter datum och en tillväxtkurva."
+    ],
+    [
+      "Bilderna stannar på enheten",
+      "Enheten känner igen kroppsställningen och golvet i realtid."
+    ]
+  ],
+  "journal": "Tillväxtdagbok",
+  "screenshot": "Dagbok med senaste längden, tillväxtkurvan och tidigare mätningar",
+  "stepsTitle": "Mät barnets längd",
+  "steps": [
+    "Välj en plats med jämnt ljus. Be barnet ta av skor och mössa och stå rakt.",
+    "Starta mätningen och tillåt kameraåtkomst.",
+    "För kameran långsamt över golvet och få med hjässan och båda fötterna.",
+    "Be barnet stå stilla tills resultatet visas. Spara eller mät igen."
+  ],
+  "troubleshooting": [
+    "Inget resultat?",
+    "Ha bara en person i bild, se till att fötterna syns och undvik blanka golv. Kameraåtkomsten kan ändras i systeminställningarna."
+  ],
+  "records": [
+    "Hantera mätningar",
+    "I dagboken ser du längden efter datum och en tillväxtkurva. Tryck på raderingsknappen vid en mätning och bekräfta för att ta bort den. Värdena är uppskattningar för hemmabruk."
+  ],
+  "contact": [
+    "Support",
+    "Rapportera ett problem",
+    "Skicka inte bilder på barn eller personuppgifter."
+  ],
+  "policies": [
+    [
+      "Kamera och mätvärden",
+      "Enheten känner igen kroppsställningen och golvet i realtid. Appen sparar inga foton eller videor och skickar inga bilder till utvecklaren. När du sparar lagras datum, uppskattad längd och mätkälla i en lokal databas."
+    ],
+    [
+      "Dina val",
+      "Föräldern väljer vilka mätningar som ska sparas. Radera poster i dagboken eller dra in kameraåtkomsten i systeminställningarna. Enhetens inställningar avgör om lokala data ingår i säkerhetskopior."
+    ],
+    [
+      "Konto och tjänster",
+      "Appen kräver inget konto och innehåller ingen reklam, tredjepartsspårning eller analys-SDK. Webbplatsen ligger på GitHub Pages. GitHubs integritetspolicy gäller vid besök."
+    ]
+  ],
+  "githubPrivacy": "GitHubs integritetspolicy",
+  "dir": "ltr"
+}

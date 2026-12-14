@@ -1,0 +1,62 @@
+{
+  "name": "Español (Latinoamérica)",
+  "brand": "Little Ruler",
+  "language": "Idioma",
+  "help": "Ayuda",
+  "privacy": "Privacidad",
+  "hero": "Descubre cuánto ha crecido tu hijo",
+  "intro": "Pídele que se pare derecho y encuádralo de pies a cabeza. Little Ruler estima su estatura en tu dispositivo. Guarda el resultado cuando se estabilice.",
+  "cta": "Cómo medir",
+  "features": [
+    [
+      "Detección automática",
+      "Mueve la cámara despacio sobre el piso y encuadra el cuerpo completo."
+    ],
+    [
+      "Revisa su crecimiento",
+      "En el diario puedes ver las mediciones por fecha y la gráfica de crecimiento."
+    ],
+    [
+      "Las imágenes quedan en tu dispositivo",
+      "Solo se conservan la estatura confirmada, la fuente de la medición y la hora."
+    ]
+  ],
+  "journal": "Diario de crecimiento",
+  "screenshot": "Diario con la última estatura, la gráfica de crecimiento y las mediciones anteriores",
+  "stepsTitle": "Medir la estatura",
+  "steps": [
+    "Busca un lugar con luz pareja. Pídele a tu hijo que se quite los zapatos y la gorra y se pare derecho.",
+    "Inicia la medición y permite el acceso a la cámara.",
+    "Mueve el dispositivo sobre el piso hasta que se vean la parte más alta de la cabeza y ambos pies.",
+    "Pídele que se quede quieto hasta que aparezca el resultado. Guárdalo o vuelve a medir."
+  ],
+  "troubleshooting": [
+    "¿No aparece el resultado?",
+    "Deja a una sola persona en el cuadro, despeja ambos pies y evita los pisos brillantes. Puedes cambiar el permiso de la cámara en la configuración del sistema."
+  ],
+  "records": [
+    "Administrar las mediciones",
+    "Revisa las estaturas anteriores en el diario. Para quitar una, toca el botón de eliminar y confirma. Los resultados son estimaciones para uso en casa."
+  ],
+  "contact": [
+    "Contactar a soporte",
+    "Reportar un problema",
+    "Evita incluir fotos de menores o información personal en tu reporte."
+  ],
+  "policies": [
+    [
+      "Cámara y registros",
+      "El dispositivo procesa las imágenes en tiempo real para detectar la postura y el piso. La app no guarda fotos ni videos ni envía imágenes al desarrollador. Al guardar una medición, su fecha, la estatura estimada y la fuente se registran en una base de datos local."
+    ],
+    [
+      "Tus opciones",
+      "La familia elige qué mediciones guardar. Puedes eliminar entradas del diario y retirar el permiso de la cámara en la configuración del sistema. La configuración del dispositivo determina si los respaldos incluyen los datos locales."
+    ],
+    [
+      "Cuenta y servicios",
+      "La app no requiere cuenta y no incluye anuncios, seguimiento de terceros ni SDK de análisis. GitHub Pages aloja este sitio. La declaración de privacidad de GitHub se aplica a las visitas."
+    ]
+  ],
+  "githubPrivacy": "Declaración de privacidad de GitHub",
+  "dir": "ltr"
+}

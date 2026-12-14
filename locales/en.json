@@ -1,0 +1,62 @@
+{
+  "name": "English",
+  "brand": "Little Ruler",
+  "language": "Language",
+  "help": "Help",
+  "privacy": "Privacy policy",
+  "hero": "See how much your child has grown",
+  "intro": "Ask your child to stand tall with their head and feet in view. Little Ruler estimates their height on your device. Save the reading once it settles.",
+  "cta": "How to measure",
+  "features": [
+    [
+      "No points to mark",
+      "Move the camera gently over the floor, then frame your child from head to toe."
+    ],
+    [
+      "Look back by date",
+      "Open the journal to see how your child's height has changed over time."
+    ],
+    [
+      "Camera frames stay on your device",
+      "Only the confirmed height, measurement source and time go into the journal."
+    ]
+  ],
+  "journal": "Growth journal",
+  "screenshot": "Growth journal showing the latest height, growth chart and past readings",
+  "stepsTitle": "Taking a measurement",
+  "steps": [
+    "Choose an evenly lit spot. Ask your child to remove their shoes and hat and stand straight.",
+    "Start measuring and allow camera access when prompted.",
+    "Move the device gently over the floor and bring the top of the head and both feet into view.",
+    "Ask your child to stay still until a reading appears. Save it or try again."
+  ],
+  "troubleshooting": [
+    "No reading yet?",
+    "Keep just one person in view, uncover both feet and avoid reflective floors. You can change camera access in system settings."
+  ],
+  "records": [
+    "Managing readings",
+    "Open the journal to see past heights. To remove a reading, tap its delete button and confirm. Readings are estimates for home use."
+  ],
+  "contact": [
+    "Contact support",
+    "Report a problem",
+    "Please leave children's photos and personal details out of your report."
+  ],
+  "policies": [
+    [
+      "Camera and height records",
+      "Camera frames are processed live on your device to detect posture and the floor. The app never saves photos or videos or sends frames to the developer. Saving a reading adds its date, estimated height and measurement source to a local database."
+    ],
+    [
+      "Your choices",
+      "Parents decide whether to save each reading. Delete entries in the journal or revoke camera access in system settings. Device settings determine whether system backups include local data."
+    ],
+    [
+      "Accounts and services",
+      "The app requires no account and contains no ads, third-party tracking or analytics SDKs. GitHub Pages hosts this website. GitHub's privacy statement applies to site visits."
+    ]
+  ],
+  "githubPrivacy": "GitHub Privacy Statement",
+  "dir": "ltr"
+}

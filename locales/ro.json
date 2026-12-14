@@ -1,0 +1,62 @@
+{
+  "name": "Română",
+  "brand": "Little Ruler",
+  "language": "Limbă",
+  "help": "Ajutor",
+  "privacy": "Confidențialitate",
+  "hero": "Vezi cât a crescut copilul tău",
+  "intro": "Roagă copilul să stea drept și încadrează-l din cap până în picioare. Aplicația estimează înălțimea pe dispozitiv. Salvează valoarea când se stabilizează.",
+  "cta": "Cum măsori",
+  "features": [
+    [
+      "Detectare automată",
+      "Mișcă încet camera deasupra podelei și încadrează creștetul și ambele picioare."
+    ],
+    [
+      "Creșterea în timp",
+      "În jurnal găsești înălțimile după dată și graficul de creștere."
+    ],
+    [
+      "Procesare pe dispozitiv",
+      "Dispozitivul detectează postura și podeaua în timp real."
+    ]
+  ],
+  "journal": "Jurnal de creștere",
+  "screenshot": "Jurnalul cu ultima înălțime, graficul de creștere și măsurătorile anterioare",
+  "stepsTitle": "Măsurarea înălțimii",
+  "steps": [
+    "Alege un loc luminat uniform. Roagă copilul să se descalțe, să își scoată căciula și să stea drept.",
+    "Pornește măsurarea și permite accesul la cameră.",
+    "Mișcă încet camera deasupra podelei și încadrează creștetul și ambele picioare.",
+    "Copilul trebuie să stea nemișcat până apare rezultatul. Salvează-l sau măsoară din nou."
+  ],
+  "troubleshooting": [
+    "Nu apare rezultatul?",
+    "Lasă o singură persoană în cadru, eliberează zona picioarelor și evită podelele lucioase. Poți modifica accesul la cameră în configurările sistemului."
+  ],
+  "records": [
+    "Gestionarea măsurătorilor",
+    "În jurnal găsești înălțimile după dată și graficul de creștere. Pentru a șterge o înregistrare, atinge butonul de ștergere și confirmă. Rezultatele sunt estimări pentru uz casnic."
+  ],
+  "contact": [
+    "Asistență",
+    "Raportează o problemă",
+    "Nu include fotografii ale copiilor sau date personale."
+  ],
+  "policies": [
+    [
+      "Camera și înregistrările",
+      "Dispozitivul detectează postura și podeaua în timp real. Aplicația nu salvează fotografii sau filmări și nu trimite imagini dezvoltatorului. La salvare, data, înălțimea estimată și sursa măsurării sunt scrise într-o bază de date locală."
+    ],
+    [
+      "Datele tale",
+      "Părinții aleg ce măsurători să păstreze. Poți șterge înregistrări din jurnal sau retrage accesul la cameră din configurările sistemului. Includerea datelor locale în copiile de siguranță depinde de configurările dispozitivului."
+    ],
+    [
+      "Cont și servicii",
+      "Aplicația nu necesită cont și nu conține reclame, urmărire de către terți sau SDK-uri de analiză. Site-ul este găzduit pe GitHub Pages. Vizitelor li se aplică declarația de confidențialitate GitHub."
+    ]
+  ],
+  "githubPrivacy": "Declarația de confidențialitate GitHub",
+  "dir": "ltr"
+}
