@@ -58,5 +58,9 @@
     ]
   ],
   "githubPrivacy": "GitHubs privatlivserklæring",
-  "dir": "ltr"
+  "dir": "ltr",
+  "wallPhoto": [
+    "Foto med målestok",
+    "Vælg et foto forfra af hele barnet stående ret og barfodet ved væggens målestok. Nul skal være ved gulvet, og cm og mindst tre tal skal være læselige."
+  ]
 }

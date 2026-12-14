@@ -58,5 +58,9 @@
     ]
   ],
   "githubPrivacy": "Tuyên bố về quyền riêng tư của GitHub",
-  "dir": "ltr"
+  "dir": "ltr",
+  "wallPhoto": [
+    "Ảnh thước đo",
+    "Chọn ảnh toàn thân chụp chính diện khi trẻ đứng thẳng, chân trần sát thước trên tường. Vạch 0 phải ngang sàn, ký hiệu cm và ít nhất ba số phải rõ."
+  ]
 }

@@ -58,5 +58,9 @@
     ]
   ],
   "githubPrivacy": "Prohlášení GitHubu o ochraně soukromí",
-  "dir": "ltr"
+  "dir": "ltr",
+  "wallPhoto": [
+    "Fotka výškoměru",
+    "Vyberte čelní snímek celého dítěte, které stojí bosé a rovně u nástěnného metru. Nula musí být u podlahy, značka cm a alespoň tři čísla čitelná."
+  ]
 }

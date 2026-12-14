@@ -58,5 +58,9 @@
     ]
   ],
   "githubPrivacy": "Oświadczenie GitHub o ochronie prywatności",
-  "dir": "ltr"
+  "dir": "ltr",
+  "wallPhoto": [
+    "Zdjęcie wzrostomierza",
+    "Wybierz zdjęcie z przodu, na którym widać całe dziecko stojące prosto i boso przy wzrostomierzu. Zero musi być na poziomie podłogi, a oznaczenie cm i co najmniej trzy liczby muszą być czytelne."
+  ]
 }

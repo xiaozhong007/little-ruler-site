@@ -58,5 +58,9 @@
     ]
   ],
   "githubPrivacy": "Declaració de privacitat de GitHub",
-  "dir": "ltr"
+  "dir": "ltr",
+  "wallPhoto": [
+    "Foto del mesurador",
+    "Tria una foto frontal de cos sencer de l’infant descalç i dret al costat del mesurador de paret. El zero ha de ser arran de terra i cal que es llegeixin la indicació cm i almenys tres números."
+  ]
 }

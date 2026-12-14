@@ -58,5 +58,9 @@
     ]
   ],
   "githubPrivacy": "Informativa sulla privacy di GitHub",
-  "dir": "ltr"
+  "dir": "ltr",
+  "wallPhoto": [
+    "Foto del metro",
+    "Scegli una foto frontale a figura intera del bambino scalzo e diritto contro il metro a parete. Lo zero deve essere a terra e la sigla cm e almeno tre numeri devono essere leggibili."
+  ]
 }

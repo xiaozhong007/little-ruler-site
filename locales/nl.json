@@ -58,5 +58,9 @@
     ]
   ],
   "githubPrivacy": "Privacyverklaring van GitHub",
-  "dir": "ltr"
+  "dir": "ltr",
+  "wallPhoto": [
+    "Meetlatfoto",
+    "Kies een vooraanzicht van het hele kind, blootsvoets en rechtop tegen een meetlat aan de muur. De nul moet bij de vloer staan en cm en minstens drie cijfers moeten leesbaar zijn."
+  ]
 }

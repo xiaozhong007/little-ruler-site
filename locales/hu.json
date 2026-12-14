@@ -58,5 +58,9 @@
     ]
   ],
   "githubPrivacy": "A GitHub adatvédelmi nyilatkozata",
-  "dir": "ltr"
+  "dir": "ltr",
+  "wallPhoto": [
+    "Mércés fotó",
+    "Válasszon szemből készült egész alakos képet, amelyen a gyermek mezítláb, egyenesen áll a fali mércénél. A nulla a padló szintjén legyen, a cm jelzés és legalább három szám legyen olvasható."
+  ]
 }

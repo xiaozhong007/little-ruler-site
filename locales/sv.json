@@ -58,5 +58,9 @@
     ]
   ],
   "githubPrivacy": "GitHubs integritetspolicy",
-  "dir": "ltr"
+  "dir": "ltr",
+  "wallPhoto": [
+    "Foto med mätsticka",
+    "Välj en bild framifrån där hela barnet står rakt och barfota mot mätstickan. Nollan ska vara vid golvet och cm samt minst tre tal ska synas tydligt."
+  ]
 }

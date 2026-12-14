@@ -69,7 +69,7 @@ def home(lang, data, assets):
     art = f'<div class="picture"><img fetchpriority="high" src="{assets}growth.webp" width="960" height="720" alt=""></div>'
     hero = f'<section class="hero"><div class="hero-copy">{title}{intro}{cta}</div>{art}</section>'
     cards = "".join(f'<article><i>{glyph(icon)}</i><div>{content("h3",head)}{content("p",body)}</div></article>' for icon,(head,body) in zip(("measure","curve","lock"),data["features"]))
-    preview = f'<div class="preview"><img loading="lazy" src="{assets}journal.png" width="294" height="640" alt="{escape(data["screenshot"])}"></div>'
+    preview = f'<div class="preview"><img loading="lazy" src="{assets}journal/{lang}.webp" width="440" height="956" alt="{escape(data["screenshot"])}"></div>'
     return f'<main>{hero}<section class="journal">{preview}<div class="journal-copy">{content("h2",data["journal"])}{cards}</div></section></main>'
 
 
@@ -87,7 +87,7 @@ def document(lang, page, data):
     instructions = content("h2",data["stepsTitle"])+f'<ol>{steps}</ol>'
     heading, label, reminder = data["contact"]
     contact = content("h2",heading)+f'<p>{link(ISSUES,label)}</p>'+content("p",reminder)
-    return f'<main class="document">{title}<section>{instructions}</section>{section(data["troubleshooting"])}{section(data["records"])}<section>{contact}</section></main>'
+    return f'<main class="document">{title}<section>{instructions}</section>{section(data["wallPhoto"])}{section(data["troubleshooting"])}{section(data["records"])}<section>{contact}</section></main>'
 
 
 def render(lang, page, data, locales):

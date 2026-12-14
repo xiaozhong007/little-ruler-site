@@ -58,5 +58,9 @@
     ]
   ],
   "githubPrivacy": "Pernyataan privasi GitHub",
-  "dir": "ltr"
+  "dir": "ltr",
+  "wallPhoto": [
+    "Foto pembaris dinding",
+    "Pilih foto seluruh badan dari hadapan dengan anak berdiri tegak tanpa kasut di sisi pembaris dinding. Sifar mesti pada aras lantai dan tanda cm serta sekurang-kurangnya tiga nombor mesti jelas."
+  ]
 }

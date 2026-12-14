@@ -58,5 +58,9 @@
     ]
   ],
   "githubPrivacy": "Declaração de privacidade do GitHub",
-  "dir": "ltr"
+  "dir": "ltr",
+  "wallPhoto": [
+    "Foto da régua",
+    "Escolha uma fotografia frontal de corpo inteiro da criança descalça e direita junto à régua de parede. O zero deve estar ao nível do chão e a indicação cm e pelo menos três números devem estar legíveis."
+  ]
 }

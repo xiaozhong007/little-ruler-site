@@ -58,5 +58,9 @@
     ]
   ],
   "githubPrivacy": "Declaración de privacidad de GitHub",
-  "dir": "ltr"
+  "dir": "ltr",
+  "wallPhoto": [
+    "Foto del tallímetro",
+    "Elige una foto frontal de cuerpo entero del niño descalzo y erguido junto al tallímetro. Deben verse la indicación cm y al menos tres números, con el cero a ras del suelo."
+  ]
 }

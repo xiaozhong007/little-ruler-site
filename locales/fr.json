@@ -58,5 +58,9 @@
     ]
   ],
   "githubPrivacy": "Déclaration de confidentialité de GitHub",
-  "dir": "ltr"
+  "dir": "ltr",
+  "wallPhoto": [
+    "Photo de toise",
+    "Choisissez une photo de face de l’enfant en pied, debout et pieds nus contre la toise. Le zéro doit être au sol, avec la mention cm et au moins trois nombres lisibles."
+  ]
 }

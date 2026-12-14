@@ -58,5 +58,9 @@
     ]
   ],
   "githubPrivacy": "GitHub Privacy Statement",
-  "dir": "ltr"
+  "dir": "ltr",
+  "wallPhoto": [
+    "Ruler photo",
+    "Choose a front-facing photo of your child standing straight and barefoot against a wall ruler. Show the whole body, a cm label and at least three clear numbers, with zero at floor level."
+  ]
 }

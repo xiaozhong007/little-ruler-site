@@ -58,5 +58,9 @@
     ]
   ],
   "githubPrivacy": "GitHub Gizlilik Bildirimi",
-  "dir": "ltr"
+  "dir": "ltr",
+  "wallPhoto": [
+    "Cetvel fotoğrafı",
+    "Çocuğun duvar cetveline yaslanarak yalın ayak ve dik durduğu önden tam boy fotoğrafı seçin. Sıfır zemin hizasında olmalı, cm işareti ve en az üç sayı okunabilmelidir."
+  ]
 }

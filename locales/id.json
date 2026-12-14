@@ -58,5 +58,9 @@
     ]
   ],
   "githubPrivacy": "Pernyataan privasi GitHub",
-  "dir": "ltr"
+  "dir": "ltr",
+  "wallPhoto": [
+    "Foto pengukur tinggi",
+    "Pilih foto seluruh tubuh dari depan saat anak berdiri tegak tanpa alas kaki menempel pada pengukur dinding. Titik nol harus sejajar lantai, dengan tanda cm dan minimal tiga angka yang jelas."
+  ]
 }

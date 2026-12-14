@@ -58,5 +58,9 @@
     ]
   ],
   "githubPrivacy": "GitHubova izjava o privatnosti",
-  "dir": "ltr"
+  "dir": "ltr",
+  "wallPhoto": [
+    "Fotografija uz mjerilo",
+    "Odaberite fotografiju sprijeda na kojoj se vidi cijelo dijete koje stoji uspravno i bosonogo uz zidno mjerilo. Nula mora biti na podu, a oznaka cm i barem tri broja čitljivi."
+  ]
 }
