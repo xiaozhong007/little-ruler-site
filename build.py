@@ -4,7 +4,7 @@ from pathlib import Path
 from xml.etree.ElementTree import Element, SubElement, tostring
 
 ROOT = Path(__file__).resolve().parent
-DEFAULT = "zh-Hans"
+DEFAULT = "en"
 BASE = "https://xiaozhong007.github.io/little-ruler-site/"
 FILES = {"home": "", "help": "support.html", "privacy": "privacy.html"}
 ISSUES = "https://github.com/xiaozhong007/little-ruler-site/issues/new"
@@ -78,13 +78,23 @@ def section(pair):
     return f'<section>{content("h2",heading)}{content("p",body)}</section>'
 
 
-def document(lang, page, data):
+def measurement_video(lang, data, assets):
+    guide = f"{assets}guide/"
+    label = escape(data["cta"])
+    language_name = escape(data["name"])
+    return f'''<video class="measure-film" controls playsinline preload="none" aria-label="{label}" poster="{guide}measure.webp" width="864" height="464">
+<source src="{guide}measure.mp4" type="video/mp4">
+<track kind="captions" srclang="{lang}" label="{language_name}" src="{guide}{lang}.vtt">
+<a href="{guide}measure.mp4">{label}</a></video>'''
+
+
+def document(lang, page, data, assets):
     title = content("h1",data[page])
     if page == "privacy":
         sections = "".join(section(pair) for pair in data["policies"])
         return f'<main class="document">{title}{sections}<p>{link(GITHUB_PRIVACY,data["githubPrivacy"])} · {link(href(lang,"help"),data["help"])}</p></main>'
     steps = "".join(content("li",step) for step in data["steps"])
-    instructions = content("h2",data["stepsTitle"])+f'<ol>{steps}</ol>'
+    instructions = content("h2",data["stepsTitle"])+measurement_video(lang,data,assets)+f'<ol>{steps}</ol>'
     heading, label, reminder = data["contact"]
     contact = content("h2",heading)+f'<p>{link(ISSUES,label)}</p>'+content("p",reminder)
     return f'<main class="document">{title}<section>{instructions}</section>{section(data["wallPhoto"])}{section(data["troubleshooting"])}{section(data["records"])}<section>{contact}</section></main>'
@@ -93,7 +103,7 @@ def document(lang, page, data):
 def render(lang, page, data, locales):
     assets = "./" if lang == DEFAULT else "../"
     nav = navigation(lang,page,data,locales,assets)
-    body = home(lang,data,assets) if page == "home" else document(lang,page,data)
+    body = home(lang,data,assets) if page == "home" else document(lang,page,data,assets)
     footer = f'<footer><div><strong>{escape(data["brand"])}</strong><span dir="ltr">iPhone · iPad</span></div><div>{link(href(lang,"help"),data["help"])}{link(href(lang,"privacy"),data["privacy"])}</div></footer>'
     return f'''<!doctype html>
 <html lang="{lang}" dir="{data["dir"]}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -101,6 +111,18 @@ def render(lang, page, data, locales):
 <link rel="icon" href="{assets}icon.png"><link rel="stylesheet" href="{assets}style.css"></head>
 <body>{nav}{body}{footer}</body></html>
 '''
+
+
+def preserve_english_links():
+    directory = ROOT / DEFAULT
+    directory.mkdir(exist_ok=True)
+    for page, filename in FILES.items():
+        target = href(DEFAULT, page)
+        alias = directory / (filename or "index.html")
+        alias.write_text(f'''<!doctype html><html lang="en"><head><meta charset="utf-8">
+<title>Little Ruler</title><link rel="canonical" href="{target}">
+<meta http-equiv="refresh" content="0; url={target}"></head>
+<body><a href="{target}">Little Ruler</a></body></html>''')
 
 
 def build():
@@ -116,6 +138,7 @@ def build():
             target.parent.mkdir(exist_ok=True)
             target.write_text(render(lang,page,data,locales))
             SubElement(SubElement(sitemap,"url"),"loc").text = href(lang,page)
+    preserve_english_links()
     (ROOT/"sitemap.xml").write_bytes(tostring(sitemap,encoding="utf-8",xml_declaration=True))
 
 

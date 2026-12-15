@@ -69,6 +69,7 @@ article p { margin-block-start: .3rem; }
 .document h1 { font-size: clamp(2.6rem,6vw,4.4rem); margin-block-end: 2.5rem; }
 .document section { padding-block: 1.3rem; border-top: 2px solid var(--line); }
 .document h2 { font-size: 1.5rem; margin-block-end: .65rem; }
+.measure-film { display: block; width: 100%; height: auto; aspect-ratio: 864 / 464; margin-block: 1rem 1.4rem; border-radius: 1rem; background: var(--canvas); }
 .document ol { padding-inline-start: 1.65rem; margin: 0; }
 .document li { padding-inline-start: .3rem; margin: .4rem 0; }
 .document li::marker { color: var(--blue); font-weight: bold; }
