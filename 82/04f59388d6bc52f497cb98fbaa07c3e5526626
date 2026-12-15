@@ -1,0 +1,81 @@
+ar/index.html
+  s_82e5cbe65e5a91::t_5e1795c92aa206 4,8
+ar/privacy.html
+  s_82e5cbe65e5a91::t_535692bf0904e0 4,8
+ar/support.html
+  s_82e5cbe65e5a91::t_8324c8dad789a1 4,8-11
+build.py
+  s_82e5cbe65e5a91::t_1928919ec3b9c9 7,81-91,97,106,116-127,141
+ca/index.html
+  s_82e5cbe65e5a91::t_3d70723004a558 4,8
+ca/privacy.html
+  s_82e5cbe65e5a91::t_c8c6719e05c923 4,8
+ca/support.html
+  s_82e5cbe65e5a91::t_d08ffe1427760d 4,8-11
+cs/index.html
+  s_82e5cbe65e5a91::t_5299707ebe0d82 4,8
+cs/privacy.html
+  s_82e5cbe65e5a91::t_36e618193bba14 4,8
+cs/support.html
+  s_82e5cbe65e5a91::t_4547ba2f66d9ed 4,8-11
+da/index.html
+  s_82e5cbe65e5a91::t_6837a8edca4b22 4,8
+da/privacy.html
+  s_82e5cbe65e5a91::t_828789aab98859 4,8
+da/support.html
+  s_82e5cbe65e5a91::t_aec4e523dc8c9d 4,8-11
+de/index.html
+  s_82e5cbe65e5a91::t_ce7f0fcec5df79 4,8
+de/privacy.html
+  s_82e5cbe65e5a91::t_d2722e9b02c707 4,8
+de/support.html
+  s_82e5cbe65e5a91::t_01b412d82b0f48 4,8-11
+el/index.html
+  s_82e5cbe65e5a91::t_114fc27caa47fa 4,8
+el/privacy.html
+  s_82e5cbe65e5a91::t_9f9e2628de5a56 4,8
+el/support.html
+  s_82e5cbe65e5a91::t_038f64d7f10737 4,8-11
+en/index.html
+  s_82e5cbe65e5a91::t_13b4371a84b92d 1-4
+en/privacy.html
+  s_82e5cbe65e5a91::t_02f529ffdfc253 1-4
+en/support.html
+  s_82e5cbe65e5a91::t_c2062ef6153d84 1-4
+es-419/index.html
+  s_82e5cbe65e5a91::t_3643d84f0e4026 4,8
+es-419/privacy.html
+  s_82e5cbe65e5a91::t_4e0d33a775a4ea 4,8
+es-419/support.html
+  s_82e5cbe65e5a91::t_3bb9d8ad58ecba 4,8-11
+es/index.html
+  s_82e5cbe65e5a91::t_cac9cf825baee7 4,8
+es/privacy.html
+  s_82e5cbe65e5a91::t_26745b50a38ead 4,8
+es/support.html
+  s_82e5cbe65e5a91::t_b9958677a4c6e3 4,8-11
+fi/index.html
+  s_82e5cbe65e5a91::t_55438f229a4316 4,8
+fi/privacy.html
+  s_82e5cbe65e5a91::t_bf2c232752d85d 4,8
+fi/support.html
+  s_82e5cbe65e5a91::t_6c52dc2cbd20f6 4,8-11
+fr/index.html
+  s_82e5cbe65e5a91::t_f41feb420c4ca3 4,8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.56-trip",
+  "base_commit_sha": "8204f59388d6bc52f497cb98fbaa07c3e5526626",
+  "prompts": {},
+  "sessions": {
+    "s_82e5cbe65e5a91": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27519-f6de-7932-bba6-12fc520349da",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "zhougaolei <zhougaolei@trip.com>"
+    }
+  }
+}
